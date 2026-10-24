@@ -1,0 +1,38 @@
+# Maven and Java
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
+/logs/
+
+# IntelliJ IDEA
+*.iml
+.idea/
+out/
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Docker
+*.pid
+
+# Spring Boot
+spring.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Node (if needed later)
+node_modules/
+
+# System
+Thumbs.db
